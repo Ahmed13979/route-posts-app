@@ -59,7 +59,7 @@ export default function Navbar() {
       <div className="mx-auto flex w-full max-w-[1480px] items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-3">
           <img
-            src="/route-logo.webp"
+            src={`${import.meta.env.BASE_URL}route-logo.webp`}
             alt="Route logo"
             className="h-10 w-10 rounded-xl object-cover shadow-xs"
           />

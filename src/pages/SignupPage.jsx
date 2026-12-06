@@ -57,7 +57,7 @@ export default function SignupPage() {
       <div className="w-full max-w-md rounded-2xl border border-slate-200/80 bg-white p-8 shadow-xs">
         <div className="mb-6 text-center">
           <img
-            src="/route-logo.webp"
+            src={`${import.meta.env.BASE_URL}route-logo.webp`}
             alt="Route logo"
             className="mx-auto mb-3 h-14 w-14 rounded-2xl object-cover shadow-sm"
           />
